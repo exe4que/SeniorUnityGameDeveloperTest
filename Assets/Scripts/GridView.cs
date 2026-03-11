@@ -1,4 +1,6 @@
 
-public class GridView
+using UnityEngine;
+
+public class GridView : MonoBehaviour
 {
 }

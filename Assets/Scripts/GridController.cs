@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class GridController
+public class GridController : MonoBehaviour
 {
     [Header("Grid Dimensions")]
     [SerializeField] private int _columns = 6;
@@ -19,8 +19,14 @@ public class GridController
 
     }
 
+    public void InitializeGame()
+    {
+        
+    }
+    
     private void HandlePieceClicked(int col, int row)
     {
 
     }
+    
 }
